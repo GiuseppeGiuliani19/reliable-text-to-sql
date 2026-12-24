@@ -1,0 +1,42 @@
+{
+ "equivalente": {
+  "n": 1171,
+  "simple": 0.9991460290350128,
+  "strict": 0.9991460290350128
+ },
+ "funzione scambiata": {
+  "n": 146,
+  "simple": 0.1506849315068493,
+  "strict": 0.07534246575342465
+ },
+ "condizione persa": {
+  "n": 536,
+  "simple": 0.11567164179104478,
+  "strict": 0.014925373134328358
+ },
+ "ordine invertito": {
+  "n": 277,
+  "simple": 0.04332129963898917,
+  "strict": 0.018050541516245487
+ },
+ "confronto invertito": {
+  "n": 521,
+  "simple": 0.05182341650671785,
+  "strict": 0.009596928982725527
+ },
+ "maggiore invece di maggiore o uguale": {
+  "n": 225,
+  "simple": 0.5422222222222223,
+  "strict": 0.14666666666666667
+ },
+ "e scambiato con o": {
+  "n": 89,
+  "simple": 0.1797752808988764,
+  "strict": 0.033707865168539325
+ },
+ "filtro sui gruppi perso": {
+  "n": 92,
+  "simple": 0.14130434782608695,
+  "strict": 0.06521739130434782
+ }
+}

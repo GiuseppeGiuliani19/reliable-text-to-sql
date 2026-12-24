@@ -1,0 +1,990 @@
+{
+ "strict": {
+  "trials": 2000,
+  "databases": 40,
+  "by_alpha": {
+   "0.05": {
+    "G0": {
+     "broken": 0.4385,
+     "broken_by_question": 0.763,
+     "answers": 0.2006082425868109,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.027,
+     "broken_by_question": 0.1255,
+     "answers": 0.03830640984034511,
+     "silent": 0.753
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.0,
+     "silent": 1.0
+    }
+   },
+   "0.1": {
+    "G0": {
+     "broken": 0.3325,
+     "broken_by_question": 0.3325,
+     "answers": 0.5069113148733838,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.132,
+     "broken_by_question": 0.132,
+     "answers": 0.39415915729685264,
+     "silent": 0.04600000000000004
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.0034805429457829867,
+     "silent": 0.974
+    }
+   },
+   "0.15": {
+    "G0": {
+     "broken": 0.4845,
+     "broken_by_question": 0.59,
+     "answers": 0.6935439306839699,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.1415,
+     "broken_by_question": 0.187,
+     "answers": 0.6392999433863895,
+     "silent": 0.0004999999999999449
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.27297111728442336,
+     "silent": 0.03649999999999998
+    }
+   },
+   "0.2": {
+    "G0": {
+     "broken": 0.4345,
+     "broken_by_question": 0.697,
+     "answers": 0.856762082851104,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.044,
+     "broken_by_question": 0.2385,
+     "answers": 0.7928235790895651,
+     "silent": 0.0
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.57569839943384,
+     "silent": 0.0
+    }
+   },
+   "0.25": {
+    "G0": {
+     "broken": 0.0,
+     "broken_by_question": 0.8005,
+     "answers": 0.9654118638413957,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.0,
+     "broken_by_question": 0.1865,
+     "answers": 0.9037750236720329,
+     "silent": 0.0
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.7712910511418384,
+     "silent": 0.0
+    }
+   },
+   "0.3": {
+    "G0": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.9858035107063511,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.9732707141876807,
+     "silent": 0.0
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.9240626823080672,
+     "silent": 0.0
+    }
+   }
+  },
+  "by_size": {
+   "0.1": {
+    "10": {
+     "G0": {
+      "broken": 0.437,
+      "broken_by_question": 0.437,
+      "answers": 0.5134197287117013,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.093,
+      "broken_by_question": 0.093,
+      "answers": 0.18944442253599678,
+      "silent": 0.4175
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "20": {
+     "G0": {
+      "broken": 0.4075,
+      "broken_by_question": 0.4075,
+      "answers": 0.5084569036780091,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.1305,
+      "broken_by_question": 0.1305,
+      "answers": 0.3008620580868466,
+      "silent": 0.19199999999999995
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "30": {
+     "G0": {
+      "broken": 0.344,
+      "broken_by_question": 0.344,
+      "answers": 0.5056688087986485,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.1285,
+      "broken_by_question": 0.1285,
+      "answers": 0.3622658349911263,
+      "silent": 0.08899999999999997
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "40": {
+     "G0": {
+      "broken": 0.3325,
+      "broken_by_question": 0.3325,
+      "answers": 0.5069113148733838,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.132,
+      "broken_by_question": 0.132,
+      "answers": 0.39415915729685264,
+      "silent": 0.04600000000000004
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0034805429457829867,
+      "silent": 0.974
+     }
+    },
+    "50": {
+     "G0": {
+      "broken": 0.355,
+      "broken_by_question": 0.355,
+      "answers": 0.5102835888015235,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.1475,
+      "broken_by_question": 0.1475,
+      "answers": 0.4257990057171914,
+      "silent": 0.019499999999999962
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.048060103561768104,
+      "silent": 0.675
+     }
+    },
+    "60": {
+     "G0": {
+      "broken": 0.31,
+      "broken_by_question": 0.31,
+      "answers": 0.507240106164951,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.1385,
+      "broken_by_question": 0.1385,
+      "answers": 0.4453703725973921,
+      "silent": 0.007499999999999951
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.1108044092405901,
+      "silent": 0.31599999999999995
+     }
+    }
+   },
+   "0.15": {
+    "10": {
+     "G0": {
+      "broken": 0.5055,
+      "broken_by_question": 0.5465,
+      "answers": 0.6955385371614268,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.154,
+      "broken_by_question": 0.176,
+      "answers": 0.48586024245382725,
+      "silent": 0.13249999999999995
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "20": {
+     "G0": {
+      "broken": 0.495,
+      "broken_by_question": 0.5645,
+      "answers": 0.6927919400754973,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.1615,
+      "broken_by_question": 0.198,
+      "answers": 0.605416981231836,
+      "silent": 0.016000000000000014
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "30": {
+     "G0": {
+      "broken": 0.462,
+      "broken_by_question": 0.557,
+      "answers": 0.6889763638652664,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.1365,
+      "broken_by_question": 0.177,
+      "answers": 0.6294341115013423,
+      "silent": 0.0004999999999999449
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0859988368226999,
+      "silent": 0.507
+     }
+    },
+    "40": {
+     "G0": {
+      "broken": 0.4845,
+      "broken_by_question": 0.59,
+      "answers": 0.6935439306839699,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.1415,
+      "broken_by_question": 0.187,
+      "answers": 0.6392999433863895,
+      "silent": 0.0004999999999999449
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.27297111728442336,
+      "silent": 0.03649999999999998
+     }
+    },
+    "50": {
+     "G0": {
+      "broken": 0.506,
+      "broken_by_question": 0.6075,
+      "answers": 0.695521228360591,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.151,
+      "broken_by_question": 0.213,
+      "answers": 0.6483694152904513,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.4140915051518859,
+      "silent": 0.0024999999999999467
+     }
+    },
+    "60": {
+     "G0": {
+      "broken": 0.456,
+      "broken_by_question": 0.5805,
+      "answers": 0.6928000719137793,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.121,
+      "broken_by_question": 0.175,
+      "answers": 0.6495265827764636,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.4814455536344479,
+      "silent": 0.0
+     }
+    }
+   },
+   "0.2": {
+    "10": {
+     "G0": {
+      "broken": 0.4605,
+      "broken_by_question": 0.5945,
+      "answers": 0.8470106615683803,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.118,
+      "broken_by_question": 0.222,
+      "answers": 0.7211058207447966,
+      "silent": 0.026499999999999968
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "20": {
+     "G0": {
+      "broken": 0.447,
+      "broken_by_question": 0.6495,
+      "answers": 0.8549682513184803,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.0795,
+      "broken_by_question": 0.2435,
+      "answers": 0.77545248043101,
+      "silent": 0.0010000000000000009
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.09458687582425292,
+      "silent": 0.521
+     }
+    },
+    "30": {
+     "G0": {
+      "broken": 0.417,
+      "broken_by_question": 0.6595,
+      "answers": 0.8525024381395657,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.052,
+      "broken_by_question": 0.2125,
+      "answers": 0.7844511874123398,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.45806088607922774,
+      "silent": 0.007499999999999951
+     }
+    },
+    "40": {
+     "G0": {
+      "broken": 0.4345,
+      "broken_by_question": 0.697,
+      "answers": 0.856762082851104,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.044,
+      "broken_by_question": 0.2385,
+      "answers": 0.7928235790895651,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.57569839943384,
+      "silent": 0.0
+     }
+    },
+    "50": {
+     "G0": {
+      "broken": 0.4435,
+      "broken_by_question": 0.727,
+      "answers": 0.8589347895418921,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.037,
+      "broken_by_question": 0.2655,
+      "answers": 0.7990051847207141,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.6377795638989308,
+      "silent": 0.0
+     }
+    },
+    "60": {
+     "G0": {
+      "broken": 0.396,
+      "broken_by_question": 0.716,
+      "answers": 0.8560276250412259,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.027,
+      "broken_by_question": 0.2235,
+      "answers": 0.7993785808041236,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.002,
+      "answers": 0.6732731326287515,
+      "silent": 0.0
+     }
+    }
+   }
+  }
+ },
+ "simple": {
+  "trials": 2000,
+  "databases": 40,
+  "by_alpha": {
+   "0.05": {
+    "G0": {
+     "broken": 0.512,
+     "broken_by_question": 0.613,
+     "answers": 0.2755960755624546,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.071,
+     "broken_by_question": 0.1005,
+     "answers": 0.0853104027197029,
+     "silent": 0.5675
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.0,
+     "silent": 1.0
+    }
+   },
+   "0.1": {
+    "G0": {
+     "broken": 0.5365,
+     "broken_by_question": 0.4575,
+     "answers": 0.6456592296842123,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.271,
+     "broken_by_question": 0.1835,
+     "answers": 0.5672811389053245,
+     "silent": 0.025499999999999967
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.007559816381021393,
+     "silent": 0.947
+    }
+   },
+   "0.15": {
+    "G0": {
+     "broken": 0.438,
+     "broken_by_question": 0.438,
+     "answers": 0.8945899150741589,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.0825,
+     "broken_by_question": 0.0825,
+     "answers": 0.8425018227715877,
+     "silent": 0.0004999999999999449
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.39922124059010333,
+     "silent": 0.02849999999999997
+    }
+   },
+   "0.2": {
+    "G0": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.9821315638500308,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.9525182927728979,
+     "silent": 0.0
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.7670960568075051,
+     "silent": 0.0
+    }
+   },
+   "0.25": {
+    "G0": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.985993067281592,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.9849780701564511,
+     "silent": 0.0
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.9543233500576439,
+     "silent": 0.0
+    }
+   },
+   "0.3": {
+    "G0": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.985993067281592,
+     "silent": 0.0
+    },
+    "G1": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.985993067281592,
+     "silent": 0.0
+    },
+    "G2": {
+     "broken": 0.0,
+     "broken_by_question": 0.0,
+     "answers": 0.9857536000536385,
+     "silent": 0.0
+    }
+   }
+  },
+  "by_size": {
+   "0.1": {
+    "10": {
+     "G0": {
+      "broken": 0.56,
+      "broken_by_question": 0.5065,
+      "answers": 0.6560529260320239,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.1465,
+      "broken_by_question": 0.1275,
+      "answers": 0.3110243597094086,
+      "silent": 0.34550000000000003
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "20": {
+     "G0": {
+      "broken": 0.541,
+      "broken_by_question": 0.477,
+      "answers": 0.6496586958573148,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.217,
+      "broken_by_question": 0.17,
+      "answers": 0.46195078583847443,
+      "silent": 0.135
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "30": {
+     "G0": {
+      "broken": 0.5245,
+      "broken_by_question": 0.4545,
+      "answers": 0.6421542078218538,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.2395,
+      "broken_by_question": 0.167,
+      "answers": 0.535267508776464,
+      "silent": 0.05049999999999999
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "40": {
+     "G0": {
+      "broken": 0.5365,
+      "broken_by_question": 0.4575,
+      "answers": 0.6456592296842123,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.271,
+      "broken_by_question": 0.1835,
+      "answers": 0.5672811389053245,
+      "silent": 0.025499999999999967
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.007559816381021393,
+      "silent": 0.947
+     }
+    },
+    "50": {
+     "G0": {
+      "broken": 0.544,
+      "broken_by_question": 0.474,
+      "answers": 0.6485839076354339,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.306,
+      "broken_by_question": 0.214,
+      "answers": 0.5955300079824221,
+      "silent": 0.009000000000000008
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.06786410532844805,
+      "silent": 0.5875
+     }
+    },
+    "60": {
+     "G0": {
+      "broken": 0.5065,
+      "broken_by_question": 0.4255,
+      "answers": 0.6431879705641761,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.291,
+      "broken_by_question": 0.181,
+      "answers": 0.6054896200305426,
+      "silent": 0.0024999999999999467
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.15092789494960884,
+      "silent": 0.23399999999999999
+     }
+    }
+   },
+   "0.15": {
+    "10": {
+     "G0": {
+      "broken": 0.485,
+      "broken_by_question": 0.485,
+      "answers": 0.8791510692001582,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.1585,
+      "broken_by_question": 0.1585,
+      "answers": 0.6810398485247265,
+      "silent": 0.10850000000000004
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "20": {
+     "G0": {
+      "broken": 0.459,
+      "broken_by_question": 0.459,
+      "answers": 0.8877133783051999,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.1285,
+      "broken_by_question": 0.1285,
+      "answers": 0.8096574481898565,
+      "silent": 0.013000000000000012
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "30": {
+     "G0": {
+      "broken": 0.4365,
+      "broken_by_question": 0.4365,
+      "answers": 0.8888115759027325,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.092,
+      "broken_by_question": 0.092,
+      "answers": 0.8326314654342809,
+      "silent": 0.0004999999999999449
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.11680368443080408,
+      "silent": 0.4455
+     }
+    },
+    "40": {
+     "G0": {
+      "broken": 0.438,
+      "broken_by_question": 0.438,
+      "answers": 0.8945899150741589,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.0825,
+      "broken_by_question": 0.0825,
+      "answers": 0.8425018227715877,
+      "silent": 0.0004999999999999449
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.39922124059010333,
+      "silent": 0.02849999999999997
+     }
+    },
+    "50": {
+     "G0": {
+      "broken": 0.4485,
+      "broken_by_question": 0.4485,
+      "answers": 0.8962046645656785,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.0675,
+      "broken_by_question": 0.0675,
+      "answers": 0.847903441182955,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.5411476449867889,
+      "silent": 0.0010000000000000009
+     }
+    },
+    "60": {
+     "G0": {
+      "broken": 0.407,
+      "broken_by_question": 0.407,
+      "answers": 0.8936457252633175,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.0605,
+      "broken_by_question": 0.0605,
+      "answers": 0.8489896862575806,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.6021907074569585,
+      "silent": 0.0
+     }
+    }
+   },
+   "0.2": {
+    "10": {
+     "G0": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.9672268462832835,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.8946339666413679,
+      "silent": 0.025000000000000022
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.0,
+      "silent": 1.0
+     }
+    },
+    "20": {
+     "G0": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.9766103213908865,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.9388552119644807,
+      "silent": 0.0010000000000000009
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.1304285521126436,
+      "silent": 0.45299999999999996
+     }
+    },
+    "30": {
+     "G0": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.9793603746260375,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.9466825710871682,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.6007618805637379,
+      "silent": 0.0044999999999999485
+     }
+    },
+    "40": {
+     "G0": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.9821315638500308,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.9525182927728979,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.7670960568075051,
+      "silent": 0.0
+     }
+    },
+    "50": {
+     "G0": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.9833702737822095,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.9563425659600273,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.8453141365185391,
+      "silent": 0.0
+     }
+    },
+    "60": {
+     "G0": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.9839670733032283,
+      "silent": 0.0
+     },
+     "G1": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.9572734948243794,
+      "silent": 0.0
+     },
+     "G2": {
+      "broken": 0.0,
+      "broken_by_question": 0.0,
+      "answers": 0.880250330219179,
+      "silent": 0.0
+     }
+    }
+   }
+  }
+ }
+}

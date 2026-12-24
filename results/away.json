@@ -1,0 +1,154 @@
+{
+ "bird": {
+  "questions": 499,
+  "databases": 11,
+  "accuracy": {
+   "mean": 0.04609218436873747,
+   "low": 0.026593501666239427,
+   "high": 0.06707592802672212
+  },
+  "accuracy_simple": {
+   "mean": 0.07214428857715431,
+   "low": 0.04991325847608119,
+   "high": 0.09756381168462847
+  },
+  "auroc": 0.7393425238600212,
+  "certificates": [
+   {
+    "alpha": 0.05,
+    "threshold": null
+   },
+   {
+    "alpha": 0.1,
+    "threshold": 0.9422211992226817,
+    "risk": null,
+    "risk_low": null,
+    "risk_high": null,
+    "answers": 0,
+    "errors": 0,
+    "coverage": 0.0,
+    "arena_coverage": 0.1257429535692434
+   },
+   {
+    "alpha": 0.15,
+    "threshold": 0.8552324057909806,
+    "risk": 1.0,
+    "risk_low": 1.0,
+    "risk_high": 1.0,
+    "answers": 1,
+    "errors": 1,
+    "coverage": 0.0018181818181818182,
+    "arena_coverage": 0.5055080250212831
+   },
+   {
+    "alpha": 0.2,
+    "threshold": 0.7860727318889053,
+    "risk": 1.0,
+    "risk_low": 1.0,
+    "risk_high": 1.0,
+    "answers": 2,
+    "errors": 2,
+    "coverage": 0.0047507331378299125,
+    "arena_coverage": 0.6798839880166543
+   },
+   {
+    "alpha": 0.25,
+    "threshold": 0.6230134600382669,
+    "risk": 0.7925595238095238,
+    "risk_low": 0.6,
+    "risk_high": 0.9512276785714268,
+    "answers": 27,
+    "errors": 20,
+    "coverage": 0.06699107534086658,
+    "arena_coverage": 0.8423155542332952
+   },
+   {
+    "alpha": 0.3,
+    "threshold": 0.016966790407582765,
+    "risk": 0.9321056375229823,
+    "risk_low": 0.8972500819338765,
+    "risk_high": 0.9632573865528411,
+    "answers": 352,
+    "errors": 329,
+    "coverage": 0.708548297225847,
+    "arena_coverage": 0.9859930672815918
+   }
+  ]
+ },
+ "termite": {
+  "questions": 180,
+  "databases": 10,
+  "accuracy": {
+   "mean": 0.5333333333333333,
+   "low": 0.43820224719101125,
+   "high": 0.6188118811881188
+  },
+  "accuracy_simple": {
+   "mean": 0.5777777777777777,
+   "low": 0.5053875655257478,
+   "high": 0.6476716524912829
+  },
+  "auroc": 0.7478664658634538,
+  "certificates": [
+   {
+    "alpha": 0.05,
+    "threshold": null
+   },
+   {
+    "alpha": 0.1,
+    "threshold": 0.9422211992226817,
+    "risk": null,
+    "risk_low": null,
+    "risk_high": null,
+    "answers": 0,
+    "errors": 0,
+    "coverage": 0.0,
+    "arena_coverage": 0.1257429535692434
+   },
+   {
+    "alpha": 0.15,
+    "threshold": 0.8552324057909806,
+    "risk": 0.17333333333333334,
+    "risk_low": 0.06000000000000001,
+    "risk_high": 0.29333333333333333,
+    "answers": 34,
+    "errors": 6,
+    "coverage": 0.19122971537966826,
+    "arena_coverage": 0.5055080250212831
+   },
+   {
+    "alpha": 0.2,
+    "threshold": 0.7860727318889053,
+    "risk": 0.18035714285714285,
+    "risk_low": 0.07678571428571428,
+    "risk_high": 0.2946428571428571,
+    "answers": 56,
+    "errors": 12,
+    "coverage": 0.30359065823125586,
+    "arena_coverage": 0.6798839880166543
+   },
+   {
+    "alpha": 0.25,
+    "threshold": 0.6230134600382669,
+    "risk": 0.32529193029193026,
+    "risk_low": 0.2081637667887668,
+    "risk_high": 0.4617842574092572,
+    "answers": 98,
+    "errors": 28,
+    "coverage": 0.5583400263232677,
+    "arena_coverage": 0.8423155542332952
+   },
+   {
+    "alpha": 0.3,
+    "threshold": 0.016966790407582765,
+    "risk": 0.46096470832976416,
+    "risk_low": 0.37925359004637843,
+    "risk_high": 0.5504358824141263,
+    "answers": 175,
+    "errors": 79,
+    "coverage": 0.9755847953216374,
+    "arena_coverage": 0.9859930672815918
+   }
+  ]
+ }
+}

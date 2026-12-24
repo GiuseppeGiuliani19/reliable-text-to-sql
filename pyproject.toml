@@ -1,0 +1,42 @@
+[project]
+name = "nonloso"
+version = "0.1.0"
+description = "Un LLM per SQL che sa quando tacere, con garanzie che reggono su database mai visti"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate",
+    "bitsandbytes",
+    "faiss-cpu",
+    "huggingface_hub",
+    "numpy",
+    "pyarrow",
+    "scikit-learn>=1.10",
+    "scipy",
+    "sentence-transformers",
+    "sqlglot",
+    "torch",
+    "tqdm",
+    "transformers",
+]
+
+[project.optional-dependencies]
+app = ["fastapi", "uvicorn"]
+dev = ["pytest", "ruff", "httpx"]
+
+[project.scripts]
+nonloso = "nonloso.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nonloso"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100

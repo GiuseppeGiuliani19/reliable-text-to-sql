@@ -1,0 +1,41 @@
+[
+ {
+  "alpha": 0.05,
+  "threshold": null
+ },
+ {
+  "alpha": 0.1,
+  "threshold": 0.9422211992226817,
+  "risk": 0.031029996939087843,
+  "coverage": 0.1257429535692434,
+  "databases_above_alpha": 0.1
+ },
+ {
+  "alpha": 0.15,
+  "threshold": 0.8552324057909806,
+  "risk": 0.09290394635472077,
+  "coverage": 0.5055080250212831,
+  "databases_above_alpha": 0.26666666666666666
+ },
+ {
+  "alpha": 0.2,
+  "threshold": 0.7860727318889053,
+  "risk": 0.1406661318356105,
+  "coverage": 0.6798839880166543,
+  "databases_above_alpha": 0.26666666666666666
+ },
+ {
+  "alpha": 0.25,
+  "threshold": 0.6230134600382669,
+  "risk": 0.1913272353895518,
+  "coverage": 0.8423155542332952,
+  "databases_above_alpha": 0.2833333333333333
+ },
+ {
+  "alpha": 0.3,
+  "threshold": 0.016966790407582765,
+  "risk": 0.24526628274240442,
+  "coverage": 0.9859930672815918,
+  "databases_above_alpha": 0.3
+ }
+]

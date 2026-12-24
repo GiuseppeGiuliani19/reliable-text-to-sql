@@ -1,0 +1,2782 @@
+[
+ {
+  "alpha": 0.1,
+  "databases": [
+   {
+    "risk": 0.0,
+    "coverage": 0.06666666666666667,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0625,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.12222222222222222,
+    "answers": 11,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.375,
+    "coverage": 0.07692307692307693,
+    "answers": 8,
+    "errors": 3,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1875,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0625,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.07407407407407407,
+    "coverage": 0.34615384615384615,
+    "answers": 27,
+    "errors": 2,
+    "certified": 0.3,
+    "checked": 117.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.16666666666666666,
+    "answers": 13,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13636363636363635,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.14285714285714285,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.043478260869565216,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.08,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.16666666666666666,
+    "coverage": 0.13636363636363635,
+    "answers": 6,
+    "errors": 1,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.35294117647058826,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.044444444444444446,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.11363636363636363,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.15,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13333333333333333,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.11904761904761904,
+    "answers": 10,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.2,
+    "answers": 8,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0375,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.3333333333333333,
+    "coverage": 0.039473684210526314,
+    "answers": 3,
+    "errors": 1,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.24390243902439024,
+    "answers": 20,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.19047619047619047,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06097560975609756,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0625,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.15789473684210525,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1125,
+    "answers": 9,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.2,
+    "coverage": 0.125,
+    "answers": 5,
+    "errors": 1,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13636363636363635,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.175,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.2,
+    "coverage": 0.38461538461538464,
+    "answers": 20,
+    "errors": 4,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1111111111111111,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.125,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.025,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.125,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.047619047619047616,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.06666666666666667,
+    "coverage": 0.36585365853658536,
+    "answers": 30,
+    "errors": 2,
+    "certified": 0.55,
+    "checked": 125.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.09090909090909091,
+    "coverage": 0.275,
+    "answers": 11,
+    "errors": 1,
+    "certified": 0.125,
+    "checked": 125.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.041666666666666664,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.325,
+    "answers": 13,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.3333333333333333,
+    "answers": 10,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06666666666666667,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.125,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.02564102564102564,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06666666666666667,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.045454545454545456,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.09523809523809523,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.045454545454545456,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.07142857142857142,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.2,
+    "coverage": 0.3333333333333333,
+    "answers": 5,
+    "errors": 1,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.24358974358974358,
+    "answers": 19,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.03333333333333333,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.04838709677419355,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   }
+  ],
+  "share_certified": 0.7833333333333333,
+  "median_checked": 34.0,
+  "median_questions": 306.0,
+  "worst_broken": 0.0,
+  "recheck": {
+   "mean_risk": 0.03871847275176321,
+   "share_certified": 0.804,
+   "within_50": 0.50225,
+   "median_checked": 34.0,
+   "broken": 0.00225
+  }
+ },
+ {
+  "alpha": 0.15,
+  "databases": [
+   {
+    "risk": 0.0,
+    "coverage": 0.06666666666666667,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0625,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.12222222222222222,
+    "answers": 11,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.375,
+    "coverage": 0.07692307692307693,
+    "answers": 8,
+    "errors": 3,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1875,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0625,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.07407407407407407,
+    "coverage": 0.34615384615384615,
+    "answers": 27,
+    "errors": 2,
+    "certified": 0.925,
+    "checked": 71.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.16666666666666666,
+    "answers": 13,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13636363636363635,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.14285714285714285,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.043478260869565216,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.08,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.16666666666666666,
+    "coverage": 0.13636363636363635,
+    "answers": 6,
+    "errors": 1,
+    "certified": 0.05,
+    "checked": 35.5,
+    "broken": 0.05
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.35294117647058826,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.044444444444444446,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.11363636363636363,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.15,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13333333333333333,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.11904761904761904,
+    "answers": 10,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.2,
+    "answers": 8,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0375,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.3333333333333333,
+    "coverage": 0.039473684210526314,
+    "answers": 3,
+    "errors": 1,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.24390243902439024,
+    "answers": 20,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.19047619047619047,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06097560975609756,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0625,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.15789473684210525,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1125,
+    "answers": 9,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.2,
+    "coverage": 0.125,
+    "answers": 5,
+    "errors": 1,
+    "certified": 0.025,
+    "checked": 22.0,
+    "broken": 0.025
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13636363636363635,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.175,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.2,
+    "coverage": 0.38461538461538464,
+    "answers": 20,
+    "errors": 4,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1111111111111111,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.125,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.025,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.125,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.047619047619047616,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.06666666666666667,
+    "coverage": 0.36585365853658536,
+    "answers": 30,
+    "errors": 2,
+    "certified": 1.0,
+    "checked": 61.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.09090909090909091,
+    "coverage": 0.275,
+    "answers": 11,
+    "errors": 1,
+    "certified": 0.85,
+    "checked": 102.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.041666666666666664,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.325,
+    "answers": 13,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.3333333333333333,
+    "answers": 10,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06666666666666667,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.125,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.02564102564102564,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06666666666666667,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.045454545454545456,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.09523809523809523,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.045454545454545456,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.07142857142857142,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.2,
+    "coverage": 0.3333333333333333,
+    "answers": 5,
+    "errors": 1,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.24358974358974358,
+    "answers": 19,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.03333333333333333,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.04838709677419355,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 22.0,
+    "broken": 0.0
+   }
+  ],
+  "share_certified": 0.8166666666666667,
+  "median_checked": 22.0,
+  "median_questions": 198.0,
+  "worst_broken": 0.05,
+  "recheck": {
+   "mean_risk": 0.03871847275176321,
+   "share_certified": 0.91525,
+   "within_50": 0.7645,
+   "median_checked": 22.0,
+   "broken": 0.00075
+  }
+ },
+ {
+  "alpha": 0.2,
+  "databases": [
+   {
+    "risk": 0.0,
+    "coverage": 0.06666666666666667,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0625,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.12222222222222222,
+    "answers": 11,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.375,
+    "coverage": 0.07692307692307693,
+    "answers": 8,
+    "errors": 3,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1875,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0625,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.07407407407407407,
+    "coverage": 0.34615384615384615,
+    "answers": 27,
+    "errors": 2,
+    "certified": 1.0,
+    "checked": 36.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.16666666666666666,
+    "answers": 13,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13636363636363635,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.14285714285714285,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.043478260869565216,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.08,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.16666666666666666,
+    "coverage": 0.13636363636363635,
+    "answers": 6,
+    "errors": 1,
+    "certified": 0.25,
+    "checked": 83.5,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.35294117647058826,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.044444444444444446,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.11363636363636363,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.15,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13333333333333333,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.11904761904761904,
+    "answers": 10,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.2,
+    "answers": 8,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0375,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.3333333333333333,
+    "coverage": 0.039473684210526314,
+    "answers": 3,
+    "errors": 1,
+    "certified": 0.025,
+    "checked": 16.0,
+    "broken": 0.025
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.24390243902439024,
+    "answers": 20,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.19047619047619047,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06097560975609756,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0625,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.15789473684210525,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1125,
+    "answers": 9,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.2,
+    "coverage": 0.125,
+    "answers": 5,
+    "errors": 1,
+    "certified": 0.075,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13636363636363635,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.175,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.2,
+    "coverage": 0.38461538461538464,
+    "answers": 20,
+    "errors": 4,
+    "certified": 0.025,
+    "checked": 104.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1111111111111111,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.125,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.025,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.125,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.047619047619047616,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.06666666666666667,
+    "coverage": 0.36585365853658536,
+    "answers": 30,
+    "errors": 2,
+    "certified": 1.0,
+    "checked": 31.5,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.09090909090909091,
+    "coverage": 0.275,
+    "answers": 11,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 49.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.041666666666666664,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.325,
+    "answers": 13,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.3333333333333333,
+    "answers": 10,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06666666666666667,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.125,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.02564102564102564,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06666666666666667,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": null,
+    "coverage": 0.0,
+    "answers": 0,
+    "errors": 0,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.045454545454545456,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.09523809523809523,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.045454545454545456,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.07142857142857142,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.2,
+    "coverage": 0.3333333333333333,
+    "answers": 5,
+    "errors": 1,
+    "certified": 0.075,
+    "checked": 68.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.24358974358974358,
+    "answers": 19,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.03333333333333333,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.04838709677419355,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 16.0,
+    "broken": 0.0
+   }
+  ],
+  "share_certified": 0.8166666666666667,
+  "median_checked": 16.0,
+  "median_questions": 142.22222222222223,
+  "worst_broken": 0.025,
+  "recheck": {
+   "mean_risk": 0.03871847275176321,
+   "share_certified": 0.96175,
+   "within_50": 0.85625,
+   "median_checked": 16.0,
+   "broken": 0.001
+  }
+ },
+ {
+  "alpha": 0.25,
+  "databases": [
+   {
+    "risk": 0.0,
+    "coverage": 0.08888888888888889,
+    "answers": 8,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1,
+    "answers": 8,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.07692307692307693,
+    "coverage": 0.14444444444444443,
+    "answers": 13,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 21.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.02631578947368421,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.3,
+    "coverage": 0.09615384615384616,
+    "answers": 10,
+    "errors": 3,
+    "certified": 0.025,
+    "checked": 21.0,
+    "broken": 0.025
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.3125,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.5,
+    "coverage": 0.125,
+    "answers": 2,
+    "errors": 1,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.11764705882352941,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.07142857142857142,
+    "coverage": 0.358974358974359,
+    "answers": 28,
+    "errors": 2,
+    "certified": 1.0,
+    "checked": 21.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.20512820512820512,
+    "answers": 16,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1590909090909091,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.14285714285714285,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.043478260869565216,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.14285714285714285,
+    "coverage": 0.1590909090909091,
+    "answers": 7,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 44.5,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.25,
+    "coverage": 0.47058823529411764,
+    "answers": 8,
+    "errors": 2,
+    "certified": 0.1,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.044444444444444446,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.125,
+    "coverage": 0.18181818181818182,
+    "answers": 8,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 44.5,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.175,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13333333333333333,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.17857142857142858,
+    "answers": 15,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.275,
+    "answers": 11,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.05,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.2,
+    "coverage": 0.06578947368421052,
+    "answers": 5,
+    "errors": 1,
+    "certified": 0.55,
+    "checked": 56.5,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.35365853658536583,
+    "answers": 29,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.19047619047619047,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06097560975609756,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.075,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.18421052631578946,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.125,
+    "answers": 10,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.14285714285714285,
+    "coverage": 0.175,
+    "answers": 7,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 76.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.18181818181818182,
+    "answers": 8,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.08333333333333333,
+    "coverage": 0.3,
+    "answers": 12,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 35.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.23076923076923078,
+    "coverage": 0.5,
+    "answers": 26,
+    "errors": 6,
+    "certified": 0.1,
+    "checked": 260.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.2777777777777778,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.21428571428571427,
+    "answers": 12,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.075,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.175,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.07142857142857142,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.09302325581395349,
+    "coverage": 0.524390243902439,
+    "answers": 43,
+    "errors": 4,
+    "certified": 1.0,
+    "checked": 28.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.013157894736842105,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.06666666666666667,
+    "coverage": 0.375,
+    "answers": 15,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 21.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.25,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06944444444444445,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.45,
+    "answers": 18,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.3333333333333333,
+    "answers": 10,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.15,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.2,
+    "answers": 8,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0641025641025641,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13333333333333333,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.016129032258064516,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.045454545454545456,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.14285714285714285,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.11363636363636363,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.14285714285714285,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.25,
+    "coverage": 0.5333333333333333,
+    "answers": 8,
+    "errors": 2,
+    "certified": 0.05,
+    "checked": 72.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.28205128205128205,
+    "answers": 22,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.041666666666666664,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 13.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.14285714285714285,
+    "coverage": 0.11290322580645161,
+    "answers": 7,
+    "errors": 1,
+    "certified": 0.975,
+    "checked": 54.0,
+    "broken": 0.0
+   }
+  ],
+  "share_certified": 0.9166666666666666,
+  "median_checked": 13.0,
+  "median_questions": 104.0,
+  "worst_broken": 0.025,
+  "recheck": {
+   "mean_risk": 0.050849804550019376,
+   "share_certified": 0.97225,
+   "within_50": 0.89375,
+   "median_checked": 13.0,
+   "broken": 0.0
+  }
+ },
+ {
+  "alpha": 0.3,
+  "databases": [
+   {
+    "risk": 0.0,
+    "coverage": 0.08888888888888889,
+    "answers": 8,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1,
+    "answers": 8,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.07692307692307693,
+    "coverage": 0.14444444444444443,
+    "answers": 13,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 17.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.02631578947368421,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.3,
+    "coverage": 0.09615384615384616,
+    "answers": 10,
+    "errors": 3,
+    "certified": 0.075,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.3125,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.5,
+    "coverage": 0.125,
+    "answers": 2,
+    "errors": 1,
+    "certified": 0.0,
+    "checked": null,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.11764705882352941,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.07142857142857142,
+    "coverage": 0.358974358974359,
+    "answers": 28,
+    "errors": 2,
+    "certified": 1.0,
+    "checked": 17.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.20512820512820512,
+    "answers": 16,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1590909090909091,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.14285714285714285,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.043478260869565216,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.14285714285714285,
+    "coverage": 0.1590909090909091,
+    "answers": 7,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 23.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.25,
+    "coverage": 0.47058823529411764,
+    "answers": 8,
+    "errors": 2,
+    "certified": 0.4,
+    "checked": 125.5,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.044444444444444446,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.125,
+    "coverage": 0.18181818181818182,
+    "answers": 8,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 23.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.175,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13333333333333333,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.17857142857142858,
+    "answers": 15,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.275,
+    "answers": 11,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.05,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.2,
+    "coverage": 0.06578947368421052,
+    "answers": 5,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 53.5,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.35365853658536583,
+    "answers": 29,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.19047619047619047,
+    "answers": 4,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06097560975609756,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.075,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.18421052631578946,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.125,
+    "answers": 10,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.14285714285714285,
+    "coverage": 0.175,
+    "answers": 7,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 41.5,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.18181818181818182,
+    "answers": 8,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.08333333333333333,
+    "coverage": 0.3,
+    "answers": 12,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 20.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.23076923076923078,
+    "coverage": 0.5,
+    "answers": 26,
+    "errors": 6,
+    "certified": 0.65,
+    "checked": 144.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.2777777777777778,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.21428571428571427,
+    "answers": 12,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.075,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.175,
+    "answers": 7,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.07142857142857142,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.09302325581395349,
+    "coverage": 0.524390243902439,
+    "answers": 43,
+    "errors": 4,
+    "certified": 1.0,
+    "checked": 17.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.013157894736842105,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.06666666666666667,
+    "coverage": 0.375,
+    "answers": 15,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 13.5,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.25,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.06944444444444445,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.45,
+    "answers": 18,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.3333333333333333,
+    "answers": 10,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.15,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.1,
+    "answers": 3,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.2,
+    "answers": 8,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.0641025641025641,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.13333333333333333,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.016129032258064516,
+    "answers": 1,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.045454545454545456,
+    "answers": 2,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.14285714285714285,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.11363636363636363,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.14285714285714285,
+    "answers": 6,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.25,
+    "coverage": 0.5333333333333333,
+    "answers": 8,
+    "errors": 2,
+    "certified": 0.25,
+    "checked": 56.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.28205128205128205,
+    "answers": 22,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.0,
+    "coverage": 0.041666666666666664,
+    "answers": 5,
+    "errors": 0,
+    "certified": 1.0,
+    "checked": 10.0,
+    "broken": 0.0
+   },
+   {
+    "risk": 0.14285714285714285,
+    "coverage": 0.11290322580645161,
+    "answers": 7,
+    "errors": 1,
+    "certified": 1.0,
+    "checked": 34.0,
+    "broken": 0.0
+   }
+  ],
+  "share_certified": 0.9333333333333333,
+  "median_checked": 10.0,
+  "median_questions": 77.5,
+  "worst_broken": 0.0,
+  "recheck": {
+   "mean_risk": 0.050849804550019376,
+   "share_certified": 0.988,
+   "within_50": 0.9435,
+   "median_checked": 10.0,
+   "broken": 0.0005
+  }
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "findings": {
+  "D1": {
+   "question": "Cosa aiuta il modello?",
+   "hypothesis": "votare tra più tentativi aiuta più degli esempi già risolti.",
+   "outcome": "Non dimostrata",
+   "text": [
+    "Il voto aggiunge poco più di 1 punto (tra 0 e 2,5). Le domande simili già risolte ne tolgono 1,7, ma l'intervallo va da −8,3 a +5,0: con 240 domande non si può dire quale dei due aiuti di più.",
+    "Aiuta davvero far vedere al modello qualche valore del database: 5,4 punti in più (tra 2,1 e 8,8). Aggiungere domande simili o domande prese a caso dà lo stesso risultato: con questo modello il RAG classico non serve."
+   ]
+  },
+  "D2": {
+   "question": "Quali indizi fanno capire che la risposta è sbagliata?",
+   "hypothesis": "l'accordo tra i tentativi, controllato su copie del database con i dati cambiati, batte la probabilità dei token.",
+   "text": [
+    "L'accordo sulle copie arriva a 0,652, la probabilità media dei token a 0,577. La differenza è 0,074 (tra 0,042 e 0,108).",
+    "La regola, però, guardava il confronto più facile. La probabilità dell'intera query arriva a 0,676, e l'accordo non la batte. Contare le condizioni della query fa ancora meglio, 0,713: più la query è complicata, più è facile che sia sbagliata.",
+    "Gli indizi rendono di più insieme: 0,785. Senza le copie alterate si perde 0,012, poco ma non per caso. La rilettura del modello non aggiunge nulla di misurabile."
+   ]
+  },
+  "D3": {
+   "question": "Una garanzia calcolata per domanda regge su database nuovi?",
+   "hypothesis": "no, rompe la promessa più spesso del consentito. Calcolata per database regge, ma risponde meno.",
+   "text": [
+    "La promessa può rompersi al massimo nel 10% delle prove. La garanzia per domanda, la più usata, si rompe nel 13,2% con un errore massimo del 10% e nel 14,1% con il 15%. Lo sforamento è piccolo, e con gli altri errori massimi provati non c'è.",
+    "La garanzia per database non si è mai rotta in 2.000 prove, ma costa molto: con il 15% risponde al 27% delle domande invece che al 64%. Con il 10% non risponde quasi mai.",
+    "Calibrata su tutti i 60 database, con il 15% risponde al 51% delle domande e sbaglia il 9,3%. Vale in media: in un database su quattro l'errore supera comunque il 15%."
+   ]
+  },
+  "D4": {
+   "question": "Quante risposte bisogna controllare sul proprio database prima di fidarsi?",
+   "hypothesis": "poche decine.",
+   "text": [
+    "Con un errore massimo del 15%, l'82% dei database ottiene una garanzia propria e di solito bastano 22 risposte controllate.",
+    "Il costo vero sono le domande. All'inizio il sistema dà solo le risposte di cui è molto sicuro, circa una su nove: per trovarne 22 servono circa 200 domande. E la garanzia vale solo per le risposte così sicure.",
+    "La prova prevista aveva un difetto: in metà dei database le risposte sicure erano 5 o meno, e venivano ripescate più volte. Rifatta contando questa incertezza, regge: 91,5% dei database, ancora 22 controlli."
+   ]
+  },
+  "D5": {
+   "question": "Cosa succede con database più difficili o domande in italiano?",
+   "hypothesis": "la garanzia non si trasferisce, e il sistema se ne accorge rispondendo molto meno.",
+   "text": [
+    "Vale la regola scritta prima, ma con le soglie principali le prove sono poche. Con il 15%, su BIRD il sistema dà una sola risposta, sbagliata. Su Termite ne sbaglia 6 su 34: in media il 17,3% per database, con un intervallo tra 6% e 29%.",
+    "Che la garanzia non si trasferisca si vede bene con una soglia più larga: con il 30% l'errore vero è del 93% su BIRD e del 46% su Termite.",
+    "Il sistema però se ne accorge solo se la soglia è severa. Con il 30% risponde al 71% delle domande di BIRD, quasi sempre sbagliando."
+   ]
+  }
+ },
+ "limits": [
+  "Spider è pubblico dal 2018 e il modello può averne visto una parte. Su Termite, più recente e in italiano, le risposte giuste scendono dal 71% al 53%: quanto dipenda dalla lingua e quanto dalla memoria, qui non si può dire.",
+  "La garanzia vale in media su database simili a quelli di Spider, che sono piccoli e ordinati. Non dice nulla su un singolo database, e fuori da lì non regge.",
+  "C'è un solo modello, piccolo. Con uno più grande cambierebbero le risposte giuste e forse anche gli indizi migliori.",
+  "Anche il giudice severo sbaglia: se una query scambia \"maggiore\" con \"maggiore o uguale\", la accetta ancora nel 15% dei casi.",
+  "Le prove sulle garanzie pescano sempre dagli stessi 60 database: dicono cosa succede in quella popolazione, non in tutte.",
+  "Le query più lunghe di 200 token vengono troncate. Su BIRD succede al 7% dei tentativi.",
+  "Il ricontrollo della quarta domanda e i confronti con la probabilità dell'intera query e il numero di condizioni sono stati aggiunti dopo aver visto i risultati."
+ ]
+}

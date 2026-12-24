@@ -1,0 +1,5 @@
+# I file .cmd vogliono i fine riga di Windows anche in chi scarica lo ZIP
+*.cmd text eol=crlf
+# Font e database di esempio sono binari
+*.woff2 binary
+*.sqlite binary
