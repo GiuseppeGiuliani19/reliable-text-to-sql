@@ -2,7 +2,7 @@
 
 import pytest
 
-from nonloso.findings import (
+from reliable_sql.findings import (
     HALF,
     NO,
     OPEN,

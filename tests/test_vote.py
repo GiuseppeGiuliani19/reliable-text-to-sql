@@ -1,8 +1,8 @@
 import pytest
 
-from nonloso.instances import instances
-from nonloso.judge import judge, seeds_from
-from nonloso.vote import Attempt, signals, vote
+from reliable_sql.instances import instances
+from reliable_sql.judge import judge, seeds_from
+from reliable_sql.vote import Attempt, signals, vote
 
 PALERMO = "select count(*) from clienti where citta = 'Palermo'"
 PALERMO_AGAIN = "SELECT COUNT(id) FROM clienti WHERE citta = 'Palermo'"

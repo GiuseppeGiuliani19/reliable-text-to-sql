@@ -1,9 +1,9 @@
 import sqlite3
 from contextlib import closing
 
-from nonloso.compare import same_result
-from nonloso.instances import instances
-from nonloso.sandbox import run
+from reliable_sql.compare import same_result
+from reliable_sql.instances import instances
+from reliable_sql.sandbox import run
 
 
 def differ(paths, first, second):

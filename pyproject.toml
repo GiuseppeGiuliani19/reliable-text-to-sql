@@ -1,5 +1,5 @@
 [project]
-name = "nonloso"
+name = "reliable-text-to-sql"
 version = "0.1.0"
 description = "Un LLM per SQL che sa quando tacere, con garanzie che reggono su database mai visti"
 readme = "README.md"
@@ -25,14 +25,14 @@ app = ["fastapi", "uvicorn"]
 dev = ["pytest", "ruff", "httpx"]
 
 [project.scripts]
-nonloso = "nonloso.server:main"
+reliable-sql = "reliable_sql.server:main"
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/nonloso"]
+packages = ["src/reliable_sql"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

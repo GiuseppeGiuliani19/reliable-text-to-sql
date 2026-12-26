@@ -1,4 +1,4 @@
-from nonloso.llm import TYPICAL_NEW_TOKENS, plan
+from reliable_sql.llm import TYPICAL_NEW_TOKENS, plan
 
 
 def test_plan_covers_everything_once_and_respects_the_limit():

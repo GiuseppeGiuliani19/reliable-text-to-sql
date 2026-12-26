@@ -1,12 +1,12 @@
 """Gli esperimenti della tesi, un comando per fase. Ogni fase riprende da dove era rimasta.
 
-python -m nonloso.study judge       il giudice severo riconosce gli errori tipici?
-python -m nonloso.study tuning      tentativi con ogni configurazione, sui database dedicati
-python -m nonloso.study choose      scelta della configurazione
-python -m nonloso.study generate    tentativi su train, arena e prove fuori casa
-python -m nonloso.study evaluate    esecuzione, voto e giudizio
-python -m nonloso.study second-look l'LLM rilegge le query scelte
-python -m nonloso.study report      risultati in results/ e dati per l'app
+python -m reliable_sql.study judge       il giudice severo riconosce gli errori tipici?
+python -m reliable_sql.study tuning      tentativi con ogni configurazione, sui database dedicati
+python -m reliable_sql.study choose      scelta della configurazione
+python -m reliable_sql.study generate    tentativi su train, arena e prove fuori casa
+python -m reliable_sql.study evaluate    esecuzione, voto e giudizio
+python -m reliable_sql.study second-look l'LLM rilegge le query scelte
+python -m reliable_sql.study report      risultati in results/ e dati per l'app
 """
 
 import argparse

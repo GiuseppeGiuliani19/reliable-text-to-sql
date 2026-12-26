@@ -5,7 +5,7 @@ import numpy as np
 import pytest
 from fastapi.testclient import TestClient
 
-from nonloso.server import MAX_UPLOAD, create_app
+from reliable_sql.server import MAX_UPLOAD, create_app
 
 
 class FakeEngine:
@@ -21,7 +21,7 @@ class FakeEngine:
 
 @pytest.fixture
 def client(tmp_path):
-    (tmp_path / "index.html").write_text("<h1>Non lo so</h1>", "utf-8")
+    (tmp_path / "index.html").write_text("<h1>Reliable Text-to-SQL</h1>", "utf-8")
     with TestClient(create_app(FakeEngine(), site=tmp_path)) as client:
         yield client
 
@@ -112,5 +112,5 @@ def test_other_sites_cannot_talk_to_the_app(client, key):
 
 def test_pages_carry_a_strict_policy(client):
     page = client.get("/")
-    assert "Non lo so" in page.text
+    assert "Reliable Text-to-SQL" in page.text
     assert "default-src 'self'" in page.headers["content-security-policy"]

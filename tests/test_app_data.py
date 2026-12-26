@@ -7,14 +7,14 @@ from types import SimpleNamespace
 import numpy as np
 import pytest
 
-from nonloso.analysis import Case, build
-from nonloso.data import Question
-from nonloso.export import export_questions, overview
-from nonloso.instances import instances
-from nonloso.live import Answerer, Settings
-from nonloso.pipeline import Setup
-from nonloso.trace import table
-from nonloso.vote import Attempt, signals, vote
+from reliable_sql.analysis import Case, build
+from reliable_sql.data import Question
+from reliable_sql.export import export_questions, overview
+from reliable_sql.instances import instances
+from reliable_sql.live import Answerer, Settings
+from reliable_sql.pipeline import Setup
+from reliable_sql.trace import table
+from reliable_sql.vote import Attempt, signals, vote
 
 GOOD, BAD = "select count(*) from clienti", "select count(*) from ordini where totale > 30"
 SETUP = Setup("prova", examples=1, values=True, samples=2)

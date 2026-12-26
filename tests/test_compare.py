@@ -1,6 +1,6 @@
 import pytest
 
-from nonloso.compare import fingerprint, is_ordered, same_result
+from reliable_sql.compare import fingerprint, is_ordered, same_result
 
 
 @pytest.mark.parametrize(

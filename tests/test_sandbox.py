@@ -2,7 +2,7 @@ import time
 
 import pytest
 
-from nonloso.sandbox import QueryRefused, run
+from reliable_sql.sandbox import QueryRefused, run
 
 
 def test_reads_rows_and_column_names(shop):

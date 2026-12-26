@@ -1,5 +1,5 @@
 @echo off
-title Non lo so
+title Reliable Text-to-SQL
 cd /d "%~dp0"
 set PYTHONUTF8=1
 if not exist ".venv\Scripts\python.exe" (
@@ -10,5 +10,5 @@ if not exist ".venv\Scripts\python.exe" (
 echo Tra qualche secondo l'app si apre nel browser.
 echo Per chiudere l'app chiudi questa finestra.
 echo.
-".venv\Scripts\python.exe" -m nonloso.server --open
+".venv\Scripts\python.exe" -m reliable_sql.server --open
 pause

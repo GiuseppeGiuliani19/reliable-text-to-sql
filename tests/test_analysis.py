@@ -1,8 +1,8 @@
 import numpy as np
 import pytest
 
-from nonloso import analysis
-from nonloso.analysis import Case, auroc, build, by_database, interval
+from reliable_sql import analysis
+from reliable_sql.analysis import Case, auroc, build, by_database, interval
 
 
 def _cases(rng, prefix, n_databases, shift=0.0):

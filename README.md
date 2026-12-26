@@ -1,10 +1,10 @@
-# Non lo so
+# Reliable Text-to-SQL
 
 **Un LLM che traduce domande in SQL e sa quando tacere.**
 
 Fai una domanda su un database, il sistema scrive la query e ti dà la risposta. Il problema è che un
 LLM sbaglia in silenzio: la query funziona, il numero arriva, ma risponde a un'altra domanda. Qui il
-sistema risponde solo se l'errore è sotto un massimo che scegli tu. Altrimenti dice "non lo so".
+sistema risponde solo se l'errore è sotto un massimo che scegli tu. Altrimenti si astiene.
 
 La domanda di tesi: **un modello da 4 miliardi di parametri, su un portatile con 4 GB di memoria
 video, può rispondere su un database mai visto con un errore massimo garantito? Quanto costa in
@@ -117,10 +117,10 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install torch --index-url https://download.pytorch.org/whl/cu132
 pip install -e ".[app]"
-python -m nonloso.server --open
+python -m reliable_sql.server --open
 ```
 
-Dopo la prima volta basta un doppio clic su `Avvia Non lo so.cmd`. La prima domanda scarica il
+Dopo la prima volta basta un doppio clic su `Avvia Reliable Text-to-SQL.cmd`. La prima domanda scarica il
 modello (circa 8 GB) e gli esempi di Spider (circa 500 MB). Al modello servono circa 3,6 GB liberi
 nella scheda video: chiudi i giochi e le altre app che la usano.
 
@@ -140,13 +140,13 @@ Servono circa sei ore su una RTX 3050 da 4 GB. Spider si scarica da solo. Le alt
   non finisca nei dati di addestramento: non ripubblicarlo in chiaro.
 
 ```
-python -m nonloso.study judge
-python -m nonloso.study tuning
-python -m nonloso.study choose
-python -m nonloso.study generate
-python -m nonloso.study evaluate
-python -m nonloso.study second-look
-python -m nonloso.study report
+python -m reliable_sql.study judge
+python -m reliable_sql.study tuning
+python -m reliable_sql.study choose
+python -m reliable_sql.study generate
+python -m reliable_sql.study evaluate
+python -m reliable_sql.study second-look
+python -m reliable_sql.study report
 ```
 
 Ogni passo riprende da dove era rimasto. I test: `pip install -e ".[app,dev]"` e poi `pytest`.
@@ -156,11 +156,11 @@ Ogni passo riprende da dove era rimasto. I test: `pip install -e ".[app,dev]"` e
 | Dove | Cosa |
 |---|---|
 | [docs/specifica.md](docs/specifica.md) | Domande, ipotesi e regole, scritte prima dei risultati |
-| [src/nonloso/llm.py](src/nonloso/llm.py) | Il modello: legge la domanda una volta e scrive nove tentativi insieme |
-| [src/nonloso/sandbox.py](src/nonloso/sandbox.py) | Esecuzione delle query senza fidarsene |
-| [src/nonloso/instances.py](src/nonloso/instances.py) | Le copie del database con i dati cambiati |
-| [src/nonloso/guarantees.py](src/nonloso/guarantees.py) | Le garanzie a confronto |
-| [src/nonloso/analysis.py](src/nonloso/analysis.py) | Le risposte alle cinque domande |
+| [src/reliable_sql/llm.py](src/reliable_sql/llm.py) | Il modello: legge la domanda una volta e scrive nove tentativi insieme |
+| [src/reliable_sql/sandbox.py](src/reliable_sql/sandbox.py) | Esecuzione delle query senza fidarsene |
+| [src/reliable_sql/instances.py](src/reliable_sql/instances.py) | Le copie del database con i dati cambiati |
+| [src/reliable_sql/guarantees.py](src/reliable_sql/guarantees.py) | Le garanzie a confronto |
+| [src/reliable_sql/analysis.py](src/reliable_sql/analysis.py) | Le risposte alle cinque domande |
 | [results/](results/) | Tutti i numeri |
 | [app/](app/) | L'app: HTML, CSS e JavaScript senza framework |
 

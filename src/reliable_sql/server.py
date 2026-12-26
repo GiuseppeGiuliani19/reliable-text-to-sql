@@ -1,6 +1,6 @@
 """L'app, sul proprio computer. I risultati si vedono sempre; le domande dal vivo vogliono una GPU.
 
-    python -m nonloso.server
+    python -m reliable_sql.server
 
 Ascolta solo su questo computer. I database caricati si aprono in sola lettura, stanno in una
 cartella temporanea e spariscono alla chiusura.
@@ -131,7 +131,7 @@ def create_app(engine: Engine | None = None, site: Path = SITE) -> FastAPI:
             app.state.engine = engine or Engine(Settings.load(RESULTS), Path(folder) / "alterati")
             yield
 
-    app = FastAPI(title="Non lo so", lifespan=lifespan, docs_url=None, redoc_url=None)
+    app = FastAPI(title="Reliable Text-to-SQL", lifespan=lifespan, docs_url=None, redoc_url=None)
     # Solo questo computer: un sito malevolo aperto nel browser non può parlare con l'app.
     app.add_middleware(
         TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1", "testserver"]
@@ -221,13 +221,15 @@ def create_app(engine: Engine | None = None, site: Path = SITE) -> FastAPI:
 def main() -> None:
     import uvicorn
 
-    parser = argparse.ArgumentParser(description="Apre l'app Non lo so su questo computer.")
+    parser = argparse.ArgumentParser(
+        description="Apre l'app Reliable Text-to-SQL su questo computer."
+    )
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--open", action="store_true", help="apre anche il browser")
     args = parser.parse_args()
     os.chdir(ROOT)  # gli esempi di Spider stanno in data/, da qualunque cartella si parta
     address = f"http://localhost:{args.port}"
-    print(f"Non lo so: {address}", flush=True)
+    print(f"Reliable Text-to-SQL: {address}", flush=True)
     if args.open:
         threading.Timer(2, webbrowser.open, [address]).start()
     uvicorn.run(create_app(), host="127.0.0.1", port=args.port, log_level="warning")

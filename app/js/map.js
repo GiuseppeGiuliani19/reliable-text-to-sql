@@ -3,7 +3,7 @@ import { choosePercent, chosenPercent, outcome, threshold } from "./state.js";
 
 const COLUMNS = 10;
 const STEP = 14;
-const NAMES = { right: "Risposta giusta", wrong: "Risposta sbagliata", silent: "Non lo so" };
+const NAMES = { right: "Risposta giusta", wrong: "Risposta sbagliata", silent: "Si astiene" };
 
 export function map(overview) {
   const total = overview.databases.reduce((sum, zone) => sum + zone.questions.length, 0);
@@ -45,7 +45,7 @@ export function map(overview) {
     } else {
       reading.replaceChildren(
         "Risponde a ", h("b", null, number(answers)), ` domande su ${number(total)} e ne sbaglia `,
-        h("b", null, number(tally.wrong)), ` (${percent(tally.wrong / answers, 1)}). Alle altre dice “non lo so”.`,
+        h("b", null, number(tally.wrong)), ` (${percent(tally.wrong / answers, 1)}). Sulle altre si astiene.`,
       );
     }
     silence.textContent = `Tacendo evita ${count(tally.spared, "errore", "errori")} e rinuncia a ${count(tally.lost, "risposta giusta", "risposte giuste")}.`;
@@ -125,7 +125,7 @@ export function map(overview) {
       { class: "legend" },
       h("span", null, icon("right"), "giusta"),
       h("span", null, icon("wrong"), "sbagliata"),
-      h("span", null, s("svg", { viewBox: "0 0 14 14", "aria-hidden": "true" }, s("rect", { width: 14, height: 14, rx: 2, fill: "#dcecf6" }), mark("silent")), "non lo so"),
+      h("span", null, s("svg", { viewBox: "0 0 14 14", "aria-hidden": "true" }, s("rect", { width: 14, height: 14, rx: 2, fill: "#dcecf6" }), mark("silent")), "si astiene"),
       h("label", { for: "reveal" }, reveal, "Mostra cosa avrebbe risposto dove tace"),
     ),
     h("div", { class: "sheet" }, zones.map((item) => item.link)),

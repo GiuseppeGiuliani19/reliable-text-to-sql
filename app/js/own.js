@@ -22,7 +22,7 @@ const offline = () => h("div", { class: "stack" },
   h("h1", null, "Prova con il tuo database"),
   h("p", { class: "lead" }, "Per questa parte il modello deve girare davvero: serve un computer con una scheda NVIDIA da almeno 4 GB. Il resto dell'app funziona anche qui."),
   h("p", null, "Scarica il progetto, installalo come spiega il README e avvia:"),
-  h("pre", null, "python -m nonloso.server"));
+  h("pre", null, "python -m reliable_sql.server"));
 
 export async function own(overview) {
   const status = await fetch("api/status").then((answer) => (answer.ok ? answer.json() : null)).catch(() => null);
@@ -143,7 +143,7 @@ export async function own(overview) {
   }
   return h("div", null,
     h("h1", null, "Prova con il tuo database"),
-    h("p", { class: "lead" }, "La garanzia calcolata sui database di prova vale in media. Per il tuo ne serve una sua, e si costruisce controllando le risposte. All'inizio aspettati molti “non lo so”: nelle prove rispondeva a circa una domanda su nove, e per la garanzia al 20% ne servivano circa 140."),
+    h("p", { class: "lead" }, "La garanzia calcolata sui database di prova vale in media. Per il tuo ne serve una sua, e si costruisce controllando le risposte. All'inizio aspettati molte astensioni: nelle prove rispondeva a circa una domanda su nove, e per la garanzia al 20% ne servivano circa 140."),
     h("div", { class: "desk" },
       h("div", { class: "setup" }, h("div", { class: "stack" }, drop, example), h("div", null, h("label", { for: "own-alpha" }, "Errore massimo che accetti"), alpha), guarantee),
       h("div", { class: "stack" }, problem, stage)));

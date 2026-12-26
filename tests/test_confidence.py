@@ -1,9 +1,9 @@
 import numpy as np
 import pytest
 
-from nonloso.confidence import NEVER, Confidence, fit, out_of_fold, threshold_grid
-from nonloso.guarantees import Scores, choose
-from nonloso.validity import simulate
+from reliable_sql.confidence import NEVER, Confidence, fit, out_of_fold, threshold_grid
+from reliable_sql.guarantees import Scores, choose
+from reliable_sql.validity import simulate
 
 
 @pytest.fixture

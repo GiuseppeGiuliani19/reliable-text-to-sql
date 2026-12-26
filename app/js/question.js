@@ -81,7 +81,7 @@ export function route(item, schema, limit) {
 }
 
 export function answerBox(item, answers) {
-  if (!answers) return h("div", { class: "verdict silent" }, h("p", null, h("strong", null, "Non lo so")), h("p", null, "Il sistema non è abbastanza sicuro per rispondere."));
+  if (!answers) return h("div", { class: "verdict silent" }, h("p", null, h("strong", null, "Nessuna risposta")), h("p", null, "Il sistema non è abbastanza sicuro per rispondere."));
   return h("div", { class: "verdict" }, resultTable(item.result, "Risposta"), sql(item.sql));
 }
 
@@ -117,7 +117,7 @@ export async function question(overview, [name, id]) {
 
   const choose = h("select", { id: "db", onchange: () => (location.hash = `#/domanda/${choose.value}`) },
     [...overview.databases].sort((a, b) => a.name.localeCompare(b.name)).map((item) => h("option", { value: item.name, selected: item === zone }, `${item.name.replaceAll("_", " ")} (${item.questions.length})`)));
-  const filter = h("select", { id: "kind" }, [["", "Tutte le domande"], ["right", "Risposte giuste"], ["wrong", "Risposte sbagliate"], ["silent", "Non lo so"]].map(([value, text]) => h("option", { value }, text)));
+  const filter = h("select", { id: "kind" }, [["", "Tutte le domande"], ["right", "Risposte giuste"], ["wrong", "Risposte sbagliate"], ["silent", "Astensioni"]].map(([value, text]) => h("option", { value }, text)));
   const list = h("ol", { "aria-label": "Domande" });
   const words = h("input", { type: "search", id: "words", placeholder: "Cerca nelle domande" });
   function draw() {
@@ -129,7 +129,7 @@ export async function question(overview, [name, id]) {
     list.replaceChildren(...shown.map((item) => {
       const kind = outcome(rows.get(item.id), limit);
       return h("li", null, h("a", { href: `#/domanda/${zone.name}/${item.id}`, "aria-current": item === current && "true" },
-        icon(kind === "silent" ? "quiet" : kind), h("span", null, item.question, h("span", { class: "visually-hidden" }, { right: ", risposta giusta", wrong: ", risposta sbagliata", silent: ", non lo so" }[kind]))));
+        icon(kind === "silent" ? "quiet" : kind), h("span", null, item.question, h("span", { class: "visually-hidden" }, { right: ", risposta giusta", wrong: ", risposta sbagliata", silent: ", nessuna risposta" }[kind]))));
     }));
     if (!shown.length) list.replaceChildren(h("li", { class: "quiet" }, "Nessuna domanda con questi filtri."));
   }

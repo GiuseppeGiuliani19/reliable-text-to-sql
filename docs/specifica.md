@@ -1,4 +1,4 @@
-# Non lo so: un LLM per SQL che sa quando tacere
+# Reliable Text-to-SQL: un LLM per SQL che sa quando tacere
 
 Specifica scritta il 23 dicembre 2026, prima di generare o guardare qualunque risultato sulle
 domande di prova. Le modifiche successive vanno nella sezione "Deviazioni", con data e motivo.
@@ -55,7 +55,7 @@ Nessun database compare in due ruoli.
 4. **Esecuzione** in sola lettura, con limiti di tempo, righe e memoria.
 5. **Voto:** i tentativi si raggruppano per risultato, non per testo.
 6. **Confidenza:** segnali combinati da una regressione logistica stimata solo su train.
-7. **Decisione:** risponde se la confidenza supera la soglia garantita, altrimenti dice "non lo so".
+7. **Decisione:** risponde se la confidenza supera la soglia garantita, altrimenti si astiene.
 
 ## Quando una risposta è giusta
 

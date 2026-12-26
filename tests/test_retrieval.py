@@ -3,10 +3,10 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-from nonloso.data import Question, sample, split_databases
-from nonloso.prompts import extract_sql, generation
-from nonloso.retrieval import Examples, Match, values_in_question
-from nonloso.schema import read_schema
+from reliable_sql.data import Question, sample, split_databases
+from reliable_sql.prompts import extract_sql, generation
+from reliable_sql.retrieval import Examples, Match, values_in_question
+from reliable_sql.schema import read_schema
 
 
 def question(text, database="altro", gold=None):

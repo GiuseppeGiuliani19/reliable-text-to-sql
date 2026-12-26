@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from nonloso.guarantees import (
+from reliable_sql.guarantees import (
     OwnDatabase,
     Scores,
     choose,

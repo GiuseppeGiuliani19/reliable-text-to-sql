@@ -1,4 +1,4 @@
-from nonloso.schema import describe, read_schema
+from reliable_sql.schema import describe, read_schema
 
 
 def test_describes_tables_keys_and_frequent_values(shop):
