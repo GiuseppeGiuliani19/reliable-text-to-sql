@@ -99,8 +99,8 @@ La prima riga deve essere vicina al 100%, le altre vicine allo zero.
 Serve Python 3.12 o successivo. Per prima cosa scarica il progetto:
 
 ```
-git clone https://github.com/GiuseppeGiuliani19/non-lo-so
-cd non-lo-so
+git clone https://github.com/GiuseppeGiuliani19/reliable-text-to-sql
+cd reliable-text-to-sql
 ```
 
 L'app con tutti i risultati si apre in qualunque browser, senza scheda video e senza installare altro.
